@@ -175,7 +175,6 @@ while (1)
 ```
 
 ## Circuit Connections
-![Uploading image.png…]()
 
 
 ### Slot 1 Pushbutton
